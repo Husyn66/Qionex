@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Telegram theme variables (bound by @telegram-apps/sdk) with light fallbacks */
+:root {
+  --app-bg: var(--tg-theme-secondary-bg-color, #f2f3f5);
+  --app-card: var(--tg-theme-section-bg-color, var(--tg-theme-bg-color, #ffffff));
+  --app-text: var(--tg-theme-text-color, #111827);
+  --app-hint: var(--tg-theme-hint-color, #8a8f98);
+  --app-link: var(--tg-theme-link-color, #0f9d58);
+  --app-accent: var(--tg-theme-button-color, #0f9d58);
+  --app-accent-text: var(--tg-theme-button-text-color, #ffffff);
+  --app-danger: var(--tg-theme-destructive-text-color, #e5484d);
+  --app-separator: var(--tg-theme-section-separator-color, rgba(0, 0, 0, 0.08));
+  --app-header: var(--tg-theme-header-bg-color, var(--app-bg));
+  color-scheme: light dark;
+}
+
+@theme inline {
+  --color-bg: var(--app-bg);
+  --color-card: var(--app-card);
+  --color-fg: var(--app-text);
+  --color-hint: var(--app-hint);
+  --color-link: var(--app-link);
+  --color-accent: var(--app-accent);
+  --color-accent-fg: var(--app-accent-text);
+  --color-danger: var(--app-danger);
+  --color-sep: var(--app-separator);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --animate-fade-up: fade-up 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-slide-in: slide-in 0.26s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-sheet: sheet-up 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+
+html, body, #root {
+  min-height: 100%;
+  background: var(--app-bg);
+  color: var(--app-text);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+body { margin: 0; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+input, textarea, select, button { font: inherit; color: inherit; }
+.skeleton {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--app-hint) 12%, transparent) 25%,
+    color-mix(in srgb, var(--app-hint) 24%, transparent) 37%, color-mix(in srgb, var(--app-hint) 12%, transparent) 63%);
+  background-size: 400% 100%;
+  animation: var(--animate-shimmer);
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+.pb-safe { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 76px); }
+.tap { transition: transform 0.12s ease, opacity 0.12s ease; }
+.tap:active { transform: scale(0.97); opacity: 0.85; }

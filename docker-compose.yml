@@ -1,0 +1,105 @@
+name: zemlyaki
+
+x-backend: &backend
+  build: ./backend
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-diaspora}:${POSTGRES_PASSWORD:-diaspora}@postgres:5432/${POSTGRES_DB:-diaspora}
+    REDIS_URL: redis://redis:6379/0
+    MEDIA_DIR: /app/media
+  restart: unless-stopped
+  depends_on:
+    postgres:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-diaspora}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-diaspora}
+      POSTGRES_DB: ${POSTGRES_DB:-diaspora}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # One-shot job: alembic migrations + reference data (+ demo content when SEED_DEMO=true)
+  migrate:
+    <<: *backend
+    command: ["migrate"]
+    restart: "no"
+
+  api:
+    <<: *backend
+    command: ["api"]
+    volumes:
+      - media:/app/media
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  bot:
+    <<: *backend
+    command: ["bot"]
+    volumes:
+      - media:/app/media
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  miniapp:
+    build:
+      context: ./miniapp
+    restart: unless-stopped
+    ports:
+      - "${MINIAPP_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # HTTPS reverse proxy (Telegram requires HTTPS for Mini Apps and webhooks)
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - miniapp
+
+volumes:
+  pgdata:
+  redisdata:
+  media:
+  caddy_data:
+  caddy_config:

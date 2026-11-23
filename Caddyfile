@@ -1,0 +1,19 @@
+# Automatic HTTPS (Let's Encrypt) for the Mini App and the Telegram webhook.
+# DOMAIN=localhost issues a locally-trusted certificate for development.
+{$DOMAIN:localhost} {
+	encode zstd gzip
+
+	# Telegram webhook (used only when BOT_MODE=webhook)
+	handle /tg/webhook* {
+		reverse_proxy bot:8081
+	}
+
+	handle {
+		reverse_proxy miniapp:80
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+}

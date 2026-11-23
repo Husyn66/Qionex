@@ -1,0 +1,20 @@
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/media/
+
+# node
+node_modules/
+miniapp/dist/
+*.tsbuildinfo
+
+# tooling caches
+.ruff_cache/
+dump.rdb
