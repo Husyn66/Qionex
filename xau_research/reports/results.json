@@ -1,0 +1,1306 @@
+{
+ "source": "https://data.binance.vision (через S3-листинг s3-ap-northeast-1.amazonaws.com/data.binance.vision), 602 zip-файлов, SHA256 каждого проверен при загрузке",
+ "audit": [
+  {
+   "name": "last 1m",
+   "start": "2025-12-11 08:05:00+00:00",
+   "end": "2026-11-30 23:59:00+00:00",
+   "bars": 510715,
+   "missing_minutes": 0,
+   "gap_count": 0,
+   "largest_gaps": [],
+   "bad_ohlc": 0,
+   "misaligned": 0
+  },
+  {
+   "name": "mark 1m",
+   "start": "2025-12-11 06:08:00+00:00",
+   "end": "2026-11-30 23:59:00+00:00",
+   "bars": 509392,
+   "missing_minutes": 1440,
+   "gap_count": 1,
+   "largest_gaps": [
+    [
+     "2026-06-29 00:00:00+00:00",
+     1440
+    ]
+   ],
+   "bad_ohlc": 0,
+   "misaligned": 0
+  },
+  {
+   "name": "index 1m",
+   "start": "2025-12-11 00:00:00+00:00",
+   "end": "2026-11-30 23:59:00+00:00",
+   "bars": 509760,
+   "missing_minutes": 1440,
+   "gap_count": 1,
+   "largest_gaps": [
+    [
+     "2026-06-29 00:00:00+00:00",
+     1440
+    ]
+   ],
+   "bad_ohlc": 0,
+   "misaligned": 0
+  }
+ ],
+ "funding": {
+  "rows": 2127,
+  "start": "2025-12-11 08:00:00+00:00",
+  "end": "2026-11-30 20:00:00+00:00",
+  "interval_hours": {
+   "4": 2126,
+   "8": 1
+  },
+  "mean_rate_per_period": 5.489919134931829e-05,
+  "annualized_long_pays_pct": 12.02,
+  "min": -0.00335043,
+  "max": 0.005
+ },
+ "index_closures": {
+  "count": 103,
+  "last_closure_start": "2026-05-07 21:00:00+00:00",
+  "last_closure_reopen": "2026-05-07 22:00:00+00:00",
+  "weekend_closures_ge12h": 23
+ },
+ "spread_estimate": {
+  "days": 33,
+  "median_spread_bps": 0.022,
+  "p90_of_daily_p90_bps": 9.083,
+  "median_trade_usdt": 194.5,
+  "per_day": [
+   {
+    "day": "2025-12-12",
+    "pairs": 283,
+    "trades": 9538,
+    "median_spread_bps": 2.895,
+    "p90_spread_bps": 24.472,
+    "median_trade_usdt": 99.176
+   },
+   {
+    "day": "2025-12-15",
+    "pairs": 123,
+    "trades": 5459,
+    "median_spread_bps": 3.988,
+    "p90_spread_bps": 16.404,
+    "median_trade_usdt": 99.498
+   },
+   {
+    "day": "2025-12-20",
+    "pairs": 3,
+    "trades": 747,
+    "median_spread_bps": 3.225,
+    "p90_spread_bps": 24.665,
+    "median_trade_usdt": 121.543
+   },
+   {
+    "day": "2025-12-22",
+    "pairs": 332,
+    "trades": 8768,
+    "median_spread_bps": 2.895,
+    "p90_spread_bps": 9.809,
+    "median_trade_usdt": 194.514
+   },
+   {
+    "day": "2025-12-29",
+    "pairs": 1532,
+    "trades": 19727,
+    "median_spread_bps": 1.81,
+    "p90_spread_bps": 6.183,
+    "median_trade_usdt": 196.759
+   },
+   {
+    "day": "2026-01-01",
+    "pairs": 236,
+    "trades": 2110,
+    "median_spread_bps": 1.688,
+    "p90_spread_bps": 1.688,
+    "median_trade_usdt": 475.549
+   },
+   {
+    "day": "2026-01-08",
+    "pairs": 2727,
+    "trades": 35180,
+    "median_spread_bps": 0.52,
+    "p90_spread_bps": 1.573,
+    "median_trade_usdt": 111.238
+   },
+   {
+    "day": "2026-01-15",
+    "pairs": 6034,
+    "trades": 70399,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.607,
+    "median_trade_usdt": 96.881
+   },
+   {
+    "day": "2026-01-22",
+    "pairs": 11687,
+    "trades": 94109,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.581,
+    "median_trade_usdt": 326.118
+   },
+   {
+    "day": "2026-02-01",
+    "pairs": 50435,
+    "trades": 302221,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.918,
+    "median_trade_usdt": 393.384
+   },
+   {
+    "day": "2026-02-08",
+    "pairs": 19154,
+    "trades": 167260,
+    "median_spread_bps": 0.02,
+    "p90_spread_bps": 0.1,
+    "median_trade_usdt": 383.641
+   },
+   {
+    "day": "2026-02-15",
+    "pairs": 5765,
+    "trades": 67505,
+    "median_spread_bps": 0.02,
+    "p90_spread_bps": 0.06,
+    "median_trade_usdt": 311.303
+   },
+   {
+    "day": "2026-02-22",
+    "pairs": 14559,
+    "trades": 96630,
+    "median_spread_bps": 0.02,
+    "p90_spread_bps": 0.02,
+    "median_trade_usdt": 409.888
+   },
+   {
+    "day": "2026-03-01",
+    "pairs": 60155,
+    "trades": 355199,
+    "median_spread_bps": 0.019,
+    "p90_spread_bps": 0.019,
+    "median_trade_usdt": 471.429
+   },
+   {
+    "day": "2026-03-08",
+    "pairs": 21004,
+    "trades": 171897,
+    "median_spread_bps": 0.019,
+    "p90_spread_bps": 0.292,
+    "median_trade_usdt": 351.831
+   },
+   {
+    "day": "2026-03-15",
+    "pairs": 18952,
+    "trades": 121205,
+    "median_spread_bps": 0.02,
+    "p90_spread_bps": 0.02,
+    "median_trade_usdt": 251.198
+   },
+   {
+    "day": "2026-03-22",
+    "pairs": 27695,
+    "trades": 191714,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.067,
+    "median_trade_usdt": 314.69
+   },
+   {
+    "day": "2026-04-01",
+    "pairs": 68130,
+    "trades": 454878,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.021,
+    "median_trade_usdt": 353.39
+   },
+   {
+    "day": "2026-04-08",
+    "pairs": 56418,
+    "trades": 414673,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.021,
+    "median_trade_usdt": 298.831
+   },
+   {
+    "day": "2026-04-15",
+    "pairs": 34451,
+    "trades": 247645,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.021,
+    "median_trade_usdt": 297.401
+   },
+   {
+    "day": "2026-04-22",
+    "pairs": 29169,
+    "trades": 217097,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.021,
+    "median_trade_usdt": 228.418
+   },
+   {
+    "day": "2026-05-01",
+    "pairs": 35403,
+    "trades": 221102,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.022,
+    "median_trade_usdt": 278.606
+   },
+   {
+    "day": "2026-05-08",
+    "pairs": 27144,
+    "trades": 232921,
+    "median_spread_bps": 0.021,
+    "p90_spread_bps": 0.021,
+    "median_trade_usdt": 146.311
+   },
+   {
+    "day": "2026-05-15",
+    "pairs": 55102,
+    "trades": 376915,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.022,
+    "median_trade_usdt": 192.211
+   },
+   {
+    "day": "2026-05-22",
+    "pairs": 20879,
+    "trades": 181657,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.022,
+    "median_trade_usdt": 108.554
+   },
+   {
+    "day": "2026-06-01",
+    "pairs": 26742,
+    "trades": 229280,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.022,
+    "median_trade_usdt": 102.996
+   },
+   {
+    "day": "2026-06-08",
+    "pairs": 37420,
+    "trades": 328555,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 86.637
+   },
+   {
+    "day": "2026-06-15",
+    "pairs": 34553,
+    "trades": 293770,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 52.159
+   },
+   {
+    "day": "2026-06-22",
+    "pairs": 33837,
+    "trades": 269700,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.024,
+    "median_trade_usdt": 83.86
+   },
+   {
+    "day": "2026-07-01",
+    "pairs": 65603,
+    "trades": 436437,
+    "median_spread_bps": 0.025,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 183.23
+   },
+   {
+    "day": "2026-07-08",
+    "pairs": 58803,
+    "trades": 491069,
+    "median_spread_bps": 0.025,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 114.327
+   },
+   {
+    "day": "2026-07-15",
+    "pairs": 52814,
+    "trades": 429745,
+    "median_spread_bps": 0.025,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 149.53
+   },
+   {
+    "day": "2026-07-22",
+    "pairs": 73427,
+    "trades": 405838,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.024,
+    "median_trade_usdt": 186.061
+   },
+   {
+    "day": "2026-08-01",
+    "pairs": 7662,
+    "trades": 48474,
+    "median_spread_bps": 0.025,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 97.344
+   },
+   {
+    "day": "2026-08-08",
+    "pairs": 9026,
+    "trades": 75027,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 82.712
+   },
+   {
+    "day": "2026-08-15",
+    "pairs": 3847,
+    "trades": 46446,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 192.993
+   },
+   {
+    "day": "2026-08-22",
+    "pairs": 11536,
+    "trades": 80566,
+    "median_spread_bps": 0.022,
+    "p90_spread_bps": 0.022,
+    "median_trade_usdt": 184.306
+   },
+   {
+    "day": "2026-09-01",
+    "pairs": 96507,
+    "trades": 661604,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 163.751
+   },
+   {
+    "day": "2026-09-08",
+    "pairs": 72844,
+    "trades": 549781,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 202.94
+   },
+   {
+    "day": "2026-09-15",
+    "pairs": 66604,
+    "trades": 441866,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 189.728
+   },
+   {
+    "day": "2026-09-22",
+    "pairs": 84554,
+    "trades": 663137,
+    "median_spread_bps": 0.023,
+    "p90_spread_bps": 0.023,
+    "median_trade_usdt": 152.583
+   },
+   {
+    "day": "2026-10-01",
+    "pairs": 72303,
+    "trades": 565319,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.024,
+    "median_trade_usdt": 112.73
+   },
+   {
+    "day": "2026-10-08",
+    "pairs": 80522,
+    "trades": 489683,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.024,
+    "median_trade_usdt": 132.121
+   },
+   {
+    "day": "2026-10-15",
+    "pairs": 81734,
+    "trades": 524996,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.024,
+    "median_trade_usdt": 166.252
+   },
+   {
+    "day": "2026-10-22",
+    "pairs": 111999,
+    "trades": 645701,
+    "median_spread_bps": 0.024,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 149.87
+   },
+   {
+    "day": "2026-11-01",
+    "pairs": 26752,
+    "trades": 123550,
+    "median_spread_bps": 0.026,
+    "p90_spread_bps": 0.026,
+    "median_trade_usdt": 89.578
+   },
+   {
+    "day": "2026-11-08",
+    "pairs": 14535,
+    "trades": 109058,
+    "median_spread_bps": 0.025,
+    "p90_spread_bps": 0.025,
+    "median_trade_usdt": 138.581
+   },
+   {
+    "day": "2026-11-15",
+    "pairs": 35750,
+    "trades": 280348,
+    "median_spread_bps": 0.026,
+    "p90_spread_bps": 0.026,
+    "median_trade_usdt": 85.323
+   },
+   {
+    "day": "2026-11-22",
+    "pairs": 26810,
+    "trades": 206114,
+    "median_spread_bps": 0.028,
+    "p90_spread_bps": 0.028,
+    "median_trade_usdt": 145.516
+   }
+  ]
+ },
+ "costs_base": {
+  "taker_fee": 0.0005,
+  "half_spread": 1.1056125314788096e-06,
+  "slippage": 2e-05,
+  "delay_min": 0,
+  "participation": 0.1,
+  "stop_fill": "close"
+ },
+ "costs_stress": {
+  "taker_fee": 0.0005,
+  "half_spread": 3.3168375944364286e-06,
+  "slippage": 6.000000000000001e-05,
+  "delay_min": 1,
+  "participation": 0.05,
+  "stop_fill": "extreme"
+ },
+ "hypotheses": {
+  "H1_weekend_reversion": {
+   "dev": {
+    "events": 21,
+    "base": {
+     "intents": 21,
+     "trades": 20,
+     "not_filled": 1,
+     "net_pnl": -206.68,
+     "return_pct": -2.067,
+     "avg_trade": -10.334,
+     "median_trade": -3.67,
+     "avg_R": -0.4935,
+     "t_stat": -1.43,
+     "win_rate_pct": 30.0,
+     "pnl_p05_p25_p50_p75_p95": [
+      -57.98,
+      -32.41,
+      -3.67,
+      2.37,
+      38.89
+     ],
+     "worst": -62.85,
+     "best": 45.01,
+     "net_without_best_10pct": -290.26,
+     "max_dd_pct": -2.82,
+     "max_dd_days": 129.1,
+     "gross": -191.69,
+     "fees": 76.08,
+     "funding": -61.1,
+     "spread_slip": 3.21,
+     "stops": 10,
+     "flagged": 6
+    },
+    "stress": {
+     "intents": 21,
+     "trades": 17,
+     "not_filled": 4,
+     "net_pnl": -271.75,
+     "return_pct": -2.717,
+     "avg_trade": -15.985,
+     "median_trade": -6.366,
+     "avg_R": -0.4743,
+     "t_stat": -1.54,
+     "win_rate_pct": 35.3,
+     "pnl_p05_p25_p50_p75_p95": [
+      -75.76,
+      -30.38,
+      -6.37,
+      4.5,
+      38.99
+     ],
+     "worst": -123.06,
+     "best": 41.94,
+     "net_without_best_10pct": -351.93,
+     "max_dd_pct": -3.44,
+     "max_dd_days": 112.1,
+     "gross": -249.77,
+     "fees": 71.9,
+     "funding": -49.93,
+     "spread_slip": 9.1,
+     "stops": 7,
+     "flagged": 3
+    },
+    "monthly_base": {
+     "2025-12": [
+      1,
+      -0.13
+     ],
+     "2026-01": [
+      5,
+      -51.18
+     ],
+     "2026-02": [
+      4,
+      -116.1
+     ],
+     "2026-03": [
+      5,
+      -45.44
+     ],
+     "2026-04": [
+      4,
+      -38.85
+     ],
+     "2026-05": [
+      1,
+      45.01
+     ]
+    },
+    "corr_signal_forward": 0.258,
+    "fee_sensitivity": {
+     "0.02%": -161.03,
+     "0.04%": -191.46,
+     "0.05%": -206.68,
+     "0.07%": -237.11
+    },
+    "random_side": {
+     "median": -181.65,
+     "p95": 67.75,
+     "share_random_better": 0.6
+    }
+   },
+   "holdout": {
+    "events": 0,
+    "base": {
+     "intents": 0,
+     "trades": 0,
+     "not_filled": 0,
+     "net_pnl": 0.0,
+     "return_pct": 0.0
+    },
+    "stress": {
+     "intents": 0,
+     "trades": 0,
+     "not_filled": 0,
+     "net_pnl": 0.0,
+     "return_pct": 0.0
+    },
+    "monthly_base": {},
+    "fee_sensitivity": {
+     "0.02%": 0.0,
+     "0.04%": 0.0,
+     "0.05%": 0.0,
+     "0.07%": 0.0
+    }
+   },
+   "gap_stress": {
+    "dev": {
+     "net_pnl": -206.68,
+     "trades": 20,
+     "not_filled": 1,
+     "flagged": 6
+    },
+    "holdout": {
+     "net_pnl": 0.0,
+     "trades": 0,
+     "not_filled": 0,
+     "flagged": 0
+    }
+   },
+   "verdict": "нет доказанного преимущества",
+   "verdict_reasons": [
+    "средний результат сделки на dev ≤ 0",
+    "на dev корреляция отклонения с последующей доходностью ≥ 0"
+   ]
+  },
+  "H2_ny_momentum_filtered": {
+   "dev": {
+    "events": 157,
+    "base": {
+     "intents": 78,
+     "trades": 78,
+     "not_filled": 0,
+     "net_pnl": -606.69,
+     "return_pct": -6.067,
+     "avg_trade": -7.778,
+     "median_trade": -9.685,
+     "avg_R": -0.1672,
+     "t_stat": -1.58,
+     "win_rate_pct": 41.0,
+     "pnl_p05_p25_p50_p75_p95": [
+      -60.62,
+      -48.1,
+      -9.69,
+      26.1,
+      76.45
+     ],
+     "worst": -72.07,
+     "best": 117.24,
+     "net_without_best_10pct": -1216.83,
+     "max_dd_pct": -6.079,
+     "max_dd_days": 203.0,
+     "gross": -165.78,
+     "fees": 451.96,
+     "funding": -11.05,
+     "spread_slip": 19.08,
+     "stops": 20,
+     "flagged": 4
+    },
+    "stress": {
+     "intents": 78,
+     "trades": 78,
+     "not_filled": 0,
+     "net_pnl": -713.26,
+     "return_pct": -7.133,
+     "avg_trade": -9.144,
+     "median_trade": -10.701,
+     "avg_R": -0.2049,
+     "t_stat": -1.82,
+     "win_rate_pct": 43.6,
+     "pnl_p05_p25_p50_p75_p95": [
+      -63.11,
+      -46.5,
+      -10.7,
+      22.86,
+      77.33
+     ],
+     "worst": -68.59,
+     "best": 122.99,
+     "net_without_best_10pct": -1332.41,
+     "max_dd_pct": -7.144,
+     "max_dd_days": 203.0,
+     "gross": -277.38,
+     "fees": 445.9,
+     "funding": -10.03,
+     "spread_slip": 56.47,
+     "stops": 22,
+     "flagged": 6
+    },
+    "monthly_base": {
+     "2026-01": [
+      8,
+      -248.38
+     ],
+     "2026-02": [
+      12,
+      37.76
+     ],
+     "2026-03": [
+      13,
+      -6.24
+     ],
+     "2026-04": [
+      11,
+      -24.79
+     ],
+     "2026-05": [
+      12,
+      -133.54
+     ],
+     "2026-06": [
+      11,
+      -61.52
+     ],
+     "2026-07": [
+      11,
+      -169.99
+     ]
+    },
+    "corr_signal_forward": -0.027,
+    "fee_sensitivity": {
+     "0.02%": -335.51,
+     "0.04%": -516.3,
+     "0.05%": -606.69,
+     "0.07%": -787.47
+    },
+    "random_side": {
+     "median": -507.25,
+     "p95": 77.45,
+     "share_random_better": 0.625
+    }
+   },
+   "holdout": {
+    "events": 86,
+    "base": {
+     "intents": 47,
+     "trades": 47,
+     "not_filled": 0,
+     "net_pnl": -800.8,
+     "return_pct": -8.008,
+     "avg_trade": -17.038,
+     "median_trade": -21.292,
+     "avg_R": -0.3409,
+     "t_stat": -2.62,
+     "win_rate_pct": 34.0,
+     "pnl_p05_p25_p50_p75_p95": [
+      -64.1,
+      -57.56,
+      -21.29,
+      9.98,
+      65.6
+     ],
+     "worst": -79.52,
+     "best": 99.75,
+     "net_without_best_10pct": -1162.08,
+     "max_dd_pct": -8.139,
+     "max_dd_days": 117.9,
+     "gross": -473.45,
+     "fees": 337.48,
+     "funding": -10.13,
+     "spread_slip": 14.25,
+     "stops": 17,
+     "flagged": 0
+    },
+    "stress": {
+     "intents": 47,
+     "trades": 47,
+     "not_filled": 0,
+     "net_pnl": -801.81,
+     "return_pct": -8.018,
+     "avg_trade": -17.06,
+     "median_trade": -23.019,
+     "avg_R": -0.3413,
+     "t_stat": -2.64,
+     "win_rate_pct": 34.0,
+     "pnl_p05_p25_p50_p75_p95": [
+      -66.35,
+      -58.81,
+      -23.02,
+      9.37,
+      65.63
+     ],
+     "worst": -80.85,
+     "best": 96.98,
+     "net_without_best_10pct": -1156.4,
+     "max_dd_pct": -8.236,
+     "max_dd_days": 117.9,
+     "gross": -474.46,
+     "fees": 337.48,
+     "funding": -10.13,
+     "spread_slip": 42.74,
+     "stops": 15,
+     "flagged": 1
+    },
+    "monthly_base": {
+     "2026-08": [
+      10,
+      -163.29
+     ],
+     "2026-09": [
+      11,
+      -243.29
+     ],
+     "2026-10": [
+      11,
+      -158.17
+     ],
+     "2026-11": [
+      15,
+      -236.04
+     ]
+    },
+    "corr_signal_forward": -0.16,
+    "fee_sensitivity": {
+     "0.02%": -598.31,
+     "0.04%": -733.3,
+     "0.05%": -800.8,
+     "0.07%": -935.79
+    },
+    "random_side": {
+     "median": -359.71,
+     "p95": 177.58,
+     "share_random_better": 0.94
+    }
+   },
+   "gap_stress": {
+    "dev": {
+     "net_pnl": -606.41,
+     "trades": 78,
+     "not_filled": 0,
+     "flagged": 5
+    },
+    "holdout": {
+     "net_pnl": -858.13,
+     "trades": 46,
+     "not_filled": 1,
+     "flagged": 0
+    }
+   },
+   "verdict": "нет доказанного преимущества",
+   "verdict_reasons": [
+    "средний результат сделки на dev ≤ 0",
+    "holdout ≤ 0 при базовых расходах",
+    "holdout ≤ 0 при стресс-расходах"
+   ]
+  },
+  "H2_ny_momentum_unfiltered": {
+   "dev": {
+    "events": 157,
+    "base": {
+     "intents": 147,
+     "trades": 147,
+     "not_filled": 0,
+     "net_pnl": -1419.55,
+     "return_pct": -14.195,
+     "avg_trade": -9.657,
+     "median_trade": -9.028,
+     "avg_R": -0.1941,
+     "t_stat": -2.77,
+     "win_rate_pct": 38.8,
+     "pnl_p05_p25_p50_p75_p95": [
+      -61.49,
+      -43.76,
+      -9.03,
+      12.82,
+      61.37
+     ],
+     "worst": -72.07,
+     "best": 199.12,
+     "net_without_best_10pct": -2528.97,
+     "max_dd_pct": -15.887,
+     "max_dd_days": 143.0,
+     "gross": -580.21,
+     "fees": 850.27,
+     "funding": -10.93,
+     "spread_slip": 35.89,
+     "stops": 36,
+     "flagged": 13
+    },
+    "stress": {
+     "intents": 147,
+     "trades": 147,
+     "not_filled": 0,
+     "net_pnl": -1642.27,
+     "return_pct": -16.423,
+     "avg_trade": -11.172,
+     "median_trade": -10.687,
+     "avg_R": -0.2289,
+     "t_stat": -3.13,
+     "win_rate_pct": 39.5,
+     "pnl_p05_p25_p50_p75_p95": [
+      -63.45,
+      -46.43,
+      -10.69,
+      11.4,
+      51.95
+     ],
+     "worst": -69.72,
+     "best": 207.48,
+     "net_without_best_10pct": -2732.43,
+     "max_dd_pct": -17.7,
+     "max_dd_days": 143.0,
+     "gross": -815.16,
+     "fees": 836.85,
+     "funding": -9.74,
+     "spread_slip": 105.97,
+     "stops": 39,
+     "flagged": 20
+    },
+    "monthly_base": {
+     "2026-01": [
+      17,
+      -64.21
+     ],
+     "2026-02": [
+      20,
+      39.61
+     ],
+     "2026-03": [
+      22,
+      -246.66
+     ],
+     "2026-04": [
+      22,
+      -59.66
+     ],
+     "2026-05": [
+      21,
+      -456.04
+     ],
+     "2026-06": [
+      22,
+      -249.06
+     ],
+     "2026-07": [
+      23,
+      -383.53
+     ]
+    },
+    "corr_signal_forward": -0.027,
+    "fee_sensitivity": {
+     "0.02%": -909.38,
+     "0.04%": -1249.49,
+     "0.05%": -1419.55,
+     "0.07%": -1759.65
+    },
+    "random_side": {
+     "median": -1019.47,
+     "p95": -93.75,
+     "share_random_better": 0.825
+    }
+   },
+   "holdout": {
+    "events": 86,
+    "base": {
+     "intents": 86,
+     "trades": 86,
+     "not_filled": 0,
+     "net_pnl": -1249.91,
+     "return_pct": -12.499,
+     "avg_trade": -14.534,
+     "median_trade": -18.352,
+     "avg_R": -0.2908,
+     "t_stat": -3.34,
+     "win_rate_pct": 36.0,
+     "pnl_p05_p25_p50_p75_p95": [
+      -62.33,
+      -57.11,
+      -18.35,
+      11.18,
+      55.42
+     ],
+     "worst": -79.52,
+     "best": 99.75,
+     "net_without_best_10pct": -1803.31,
+     "max_dd_pct": -12.624,
+     "max_dd_days": 117.9,
+     "gross": -640.06,
+     "fees": 623.3,
+     "funding": -13.45,
+     "spread_slip": 26.31,
+     "stops": 25,
+     "flagged": 0
+    },
+    "stress": {
+     "intents": 86,
+     "trades": 86,
+     "not_filled": 0,
+     "net_pnl": -1240.39,
+     "return_pct": -12.404,
+     "avg_trade": -14.423,
+     "median_trade": -17.736,
+     "avg_R": -0.2885,
+     "t_stat": -3.33,
+     "win_rate_pct": 34.9,
+     "pnl_p05_p25_p50_p75_p95": [
+      -62.11,
+      -57.36,
+      -17.74,
+      12.48,
+      55.37
+     ],
+     "worst": -80.85,
+     "best": 96.98,
+     "net_without_best_10pct": -1780.92,
+     "max_dd_pct": -12.611,
+     "max_dd_days": 117.9,
+     "gross": -629.99,
+     "fees": 623.3,
+     "funding": -12.9,
+     "spread_slip": 78.93,
+     "stops": 23,
+     "flagged": 2
+    },
+    "monthly_base": {
+     "2026-08": [
+      21,
+      -305.28
+     ],
+     "2026-09": [
+      22,
+      -420.98
+     ],
+     "2026-10": [
+      22,
+      -252.91
+     ],
+     "2026-11": [
+      21,
+      -270.73
+     ]
+    },
+    "corr_signal_forward": -0.16,
+    "fee_sensitivity": {
+     "0.02%": -875.93,
+     "0.04%": -1125.25,
+     "0.05%": -1249.91,
+     "0.07%": -1499.23
+    },
+    "random_side": {
+     "median": -634.69,
+     "p95": 29.15,
+     "share_random_better": 0.94
+    }
+   },
+   "gap_stress": {
+    "dev": {
+     "net_pnl": -1367.23,
+     "trades": 145,
+     "not_filled": 2,
+     "flagged": 14
+    },
+    "holdout": {
+     "net_pnl": -1282.37,
+     "trades": 84,
+     "not_filled": 2,
+     "flagged": 0
+    }
+   },
+   "verdict": "нет доказанного преимущества",
+   "verdict_reasons": [
+    "средний результат сделки на dev ≤ 0",
+    "holdout ≤ 0 при базовых расходах",
+    "holdout ≤ 0 при стресс-расходах"
+   ]
+  },
+  "BASE_long_same_window_filtered": {
+   "dev": {
+    "events": 157,
+    "base": {
+     "intents": 78,
+     "trades": 78,
+     "not_filled": 0,
+     "net_pnl": -588.41,
+     "return_pct": -5.884,
+     "avg_trade": -7.544,
+     "median_trade": -4.344,
+     "avg_R": -0.1608,
+     "t_stat": -1.63,
+     "win_rate_pct": 47.4,
+     "pnl_p05_p25_p50_p75_p95": [
+      -62.21,
+      -43.82,
+      -4.34,
+      25.9,
+      50.3
+     ],
+     "worst": -84.97,
+     "best": 117.24,
+     "net_without_best_10pct": -1077.15,
+     "max_dd_pct": -6.719,
+     "max_dd_days": 184.0,
+     "gross": -125.54,
+     "fees": 451.96,
+     "funding": 10.91,
+     "spread_slip": 19.08,
+     "stops": 20,
+     "flagged": 4
+    },
+    "stress": {
+     "intents": 78,
+     "trades": 78,
+     "not_filled": 0,
+     "net_pnl": -773.57,
+     "return_pct": -7.736,
+     "avg_trade": -9.918,
+     "median_trade": -2.333,
+     "avg_R": -0.2127,
+     "t_stat": -2.08,
+     "win_rate_pct": 47.4,
+     "pnl_p05_p25_p50_p75_p95": [
+      -69.29,
+      -52.48,
+      -2.33,
+      22.88,
+      47.07
+     ],
+     "worst": -82.02,
+     "best": 122.99,
+     "net_without_best_10pct": -1255.71,
+     "max_dd_pct": -8.482,
+     "max_dd_days": 184.0,
+     "gross": -317.33,
+     "fees": 445.83,
+     "funding": 10.4,
+     "spread_slip": 56.46,
+     "stops": 22,
+     "flagged": 7
+    },
+    "monthly_base": {
+     "2026-01": [
+      8,
+      -18.83
+     ],
+     "2026-02": [
+      12,
+      -53.29
+     ],
+     "2026-03": [
+      13,
+      -259.74
+     ],
+     "2026-04": [
+      11,
+      41.01
+     ],
+     "2026-05": [
+      12,
+      -90.38
+     ],
+     "2026-06": [
+      11,
+      -168.44
+     ],
+     "2026-07": [
+      11,
+      -38.75
+     ]
+    },
+    "corr_signal_forward": -0.027,
+    "fee_sensitivity": {
+     "0.02%": -317.23,
+     "0.04%": -498.02,
+     "0.05%": -588.41,
+     "0.07%": -769.19
+    },
+    "random_side": {
+     "median": -507.25,
+     "p95": 77.45,
+     "share_random_better": 0.615
+    }
+   },
+   "holdout": {
+    "events": 86,
+    "base": {
+     "intents": 47,
+     "trades": 47,
+     "not_filled": 0,
+     "net_pnl": -700.55,
+     "return_pct": -7.005,
+     "avg_trade": -14.905,
+     "median_trade": -15.614,
+     "avg_R": -0.2982,
+     "t_stat": -2.54,
+     "win_rate_pct": 40.4,
+     "pnl_p05_p25_p50_p75_p95": [
+      -63.4,
+      -57.18,
+      -15.61,
+      16.65,
+      45.62
+     ],
+     "worst": -79.52,
+     "best": 69.14,
+     "net_without_best_10pct": -955.29,
+     "max_dd_pct": -7.47,
+     "max_dd_days": 118.0,
+     "gross": -349.53,
+     "fees": 337.43,
+     "funding": 13.59,
+     "spread_slip": 14.24,
+     "stops": 16,
+     "flagged": 0
+    },
+    "stress": {
+     "intents": 47,
+     "trades": 47,
+     "not_filled": 0,
+     "net_pnl": -824.33,
+     "return_pct": -8.243,
+     "avg_trade": -17.539,
+     "median_trade": -16.706,
+     "avg_R": -0.3509,
+     "t_stat": -2.95,
+     "win_rate_pct": 38.3,
+     "pnl_p05_p25_p50_p75_p95": [
+      -68.11,
+      -59.82,
+      -16.71,
+      15.19,
+      45.16
+     ],
+     "worst": -80.85,
+     "best": 69.47,
+     "net_without_best_10pct": -1064.34,
+     "max_dd_pct": -8.855,
+     "max_dd_days": 118.0,
+     "gross": -474.73,
+     "fees": 337.38,
+     "funding": 12.22,
+     "spread_slip": 42.72,
+     "stops": 17,
+     "flagged": 1
+    },
+    "monthly_base": {
+     "2026-08": [
+      10,
+      -184.66
+     ],
+     "2026-09": [
+      11,
+      -36.6
+     ],
+     "2026-10": [
+      11,
+      -100.06
+     ],
+     "2026-11": [
+      15,
+      -379.22
+     ]
+    },
+    "corr_signal_forward": -0.16,
+    "fee_sensitivity": {
+     "0.02%": -498.09,
+     "0.04%": -633.06,
+     "0.05%": -700.55,
+     "0.07%": -835.52
+    },
+    "random_side": {
+     "median": -359.71,
+     "p95": 177.58,
+     "share_random_better": 0.88
+    }
+   },
+   "gap_stress": {
+    "dev": {
+     "net_pnl": -588.17,
+     "trades": 78,
+     "not_filled": 0,
+     "flagged": 6
+    },
+    "holdout": {
+     "net_pnl": -643.53,
+     "trades": 46,
+     "not_filled": 1,
+     "flagged": 0
+    }
+   },
+   "verdict": "базовая линия",
+   "verdict_reasons": []
+  }
+ },
+ "sensitivity_dev": {
+  "H1 hold=1h": -49.2,
+  "H1 hold=2h": -104.2,
+  "H1 hold=4h": -206.68,
+  "H1 hold=8h": -270.82,
+  "H2 lookback=10 exit=12:25": -338.94,
+  "H2 lookback=10 exit=13:25": -312.22,
+  "H2 lookback=10 exit=14:25": -456.86,
+  "H2 lookback=20 exit=12:25": -575.94,
+  "H2 lookback=20 exit=13:25": -606.69,
+  "H2 lookback=20 exit=14:25": -710.19,
+  "H2 lookback=40 exit=12:25": -408.24,
+  "H2 lookback=40 exit=13:25": -500.35,
+  "H2 lookback=40 exit=14:25": -632.9
+ },
+ "baseline_no_trade": {
+  "net_pnl": 0.0
+ },
+ "overall": "нет доказанного преимущества"
+}

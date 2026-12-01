@@ -1,0 +1,10 @@
+{
+ "overall": "нет доказанного преимущества",
+ "live_trading_enabled": false,
+ "per_hypothesis": {
+  "H1_weekend_reversion": "нет доказанного преимущества",
+  "H2_ny_momentum_filtered": "нет доказанного преимущества",
+  "H2_ny_momentum_unfiltered": "нет доказанного преимущества",
+  "BASE_long_same_window_filtered": "базовая линия"
+ }
+}

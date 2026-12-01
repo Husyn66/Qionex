@@ -1,0 +1,9 @@
+H1_weekend_reversion dev: событий 21, сделок 20, база -206.68 / стресс -271.75 USDT
+H1_weekend_reversion holdout: событий 0, сделок 0, база 0.0 / стресс 0.0 USDT
+H2_ny_momentum_filtered dev: событий 157, сделок 78, база -606.69 / стресс -713.26 USDT
+H2_ny_momentum_filtered holdout: событий 86, сделок 47, база -800.8 / стресс -801.81 USDT
+H2_ny_momentum_unfiltered dev: событий 157, сделок 147, база -1419.55 / стресс -1642.27 USDT
+H2_ny_momentum_unfiltered holdout: событий 86, сделок 86, база -1249.91 / стресс -1240.39 USDT
+BASE_long_same_window_filtered dev: событий 157, сделок 78, база -588.41 / стресс -773.57 USDT
+BASE_long_same_window_filtered holdout: событий 86, сделок 47, база -700.55 / стресс -824.33 USDT
+ИТОГ: нет доказанного преимущества
