@@ -1,0 +1,13 @@
+{
+  "name": "token-safety-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telegram bot that explains token contract risks in plain English",
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "check": "node --env-file-if-exists=.env src/cli.js",
+    "test": "node --test"
+  }
+}
